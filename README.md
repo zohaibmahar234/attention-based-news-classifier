@@ -31,3 +31,7 @@ Python, TensorFlow/Keras, Pandas, NumPy, scikit-learn
 
 
 
+
+## Run in Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zohaibmahar234/attention-based-news-classifier/blob/main/news_classification_comparison.ipynb)
